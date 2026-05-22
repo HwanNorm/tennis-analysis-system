@@ -2,6 +2,10 @@
 
 A computer vision system that analyzes tennis match videos to detect and track players and court lines, drawing them on the output video.
 
+![Output preview](output_videos/preview.gif)
+
+[Watch full output video](output_videos/output_video_fixed_3.mp4)
+
 ---
 
 ## What It Does
